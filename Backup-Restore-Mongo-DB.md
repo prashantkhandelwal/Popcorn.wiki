@@ -20,6 +20,7 @@ Open the database dump directory in 7-Zip and select first file in the list and 
 ![7-Zip-directory-view-of-split-dump-files](https://user-images.githubusercontent.com/1306711/191810145-67312d34-b13a-441d-8685-c1d689b8269d.png)
 
 After you select `Combine files...`, the below dialog will show you the total files which will get combine.
+
 ![image](https://user-images.githubusercontent.com/1306711/191810536-f5362d48-184d-42a6-9f58-2436c5418078.png)
 
 If you wish to change the directory of the combined zip file, then choose a different path or just click on `OK` to start the process. 
