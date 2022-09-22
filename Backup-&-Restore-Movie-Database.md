@@ -1,4 +1,4 @@
-## Backup MongoDB
+## Backup Database in MongoDB
 
 To take backup or database dump, use the `mongodump` command line utility. This is a fast way of taking database backup as compared to `mongoimport`. Use the below command to create a database dump.
 
@@ -11,7 +11,7 @@ Replace `database_name` and `backup_directory` with your database name and the p
 
 Note that this repository does not have `git-lfs` support enabled and therefore you won't be able to push a big zip or a json file to this repository. To ensure that `git-lfs` is not required, I have split the zip file of the database dump in multiple 10MB files using 7-Zip.
 
-### Restore
+### Restore entire database
 
 In the repository, you can find the database dump [here](https://github.com/prashantkhandelwal/Popcorn/tree/main/Database). But before you can restore it, you need to combines all the split zip files into one zip file. To do this, you can make use of 7-Zip utility. 
 
